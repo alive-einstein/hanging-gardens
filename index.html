@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101914">
+  <link rel="icon" href="./palm.svg" type="image/svg+xml">
+  <title>Hanging Gardens of Babylon</title>
+  <script type="module" crossorigin src="./assets/index-CrhpJasZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bgqy2pgn.css">
+</head>
+<body>
+  <canvas id="garden" tabindex="-1" data-label="title"></canvas>
+  <div id="shade"></div>
+  <div id="loader" role="status">
+    <img src="./palm.svg" alt="">
+    <span data-text="loading" id="status"></span>
+    <div class="line"></div><button data-text="retry" id="retry" hidden></button>
+  </div>
+  <header>
+    <div class="brand">
+      <img src="./palm.svg" alt="">
+      <h1><span data-text="garden"></span><small data-text="babylon"></small></h1>
+    </div>
+    <div class="tools">
+      <button id="sound" class="circle glass" data-label="soundOn" aria-pressed="false">
+        <svg viewBox="0 0 24 24"><path d="M11 4 5.7 9H2.8v6h2.9l5.3 5z"/><path class="mute" d="m16 10 5 5m0-5-5 5"/><path class="audible" d="M15 9q3 3 0 6m3-9q6 6 0 12"/></svg>
+      </button>
+      <button id="reset" class="circle glass" data-label="reset">
+        <svg viewBox="0 0 24 24"><path d="M3.6 10A8.6 8.6 0 1 1 6 18M3.6 4v6h6"/></svg>
+      </button>
+      <div id="picker">
+        <button id="language" class="glass" aria-haspopup="menu" aria-expanded="false" aria-controls="languages" data-label="language">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><ellipse cx="12" cy="12" rx="4.15" ry="9.3"/><path d="M3 12h18"/></svg>
+          <span id="code"></span><svg class="chevron" viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg>
+        </button>
+        <div id="languages" class="glass" role="menu" data-label="language" hidden></div>
+      </div>
+    </div>
+  </header>
+  <section id="location" aria-live="polite">
+    <div class="eyebrow"><span id="number"></span><span class="steps"><i></i><i></i><i></i><i></i></span></div>
+    <h2 id="floor"></h2>
+  </section>
+  <section id="guide" data-label="controls">
+    <button id="explore" class="glass">
+      <svg viewBox="0 0 24 24"><rect x="5.2" y="1.9" width="13.6" height="20.2" rx="6.8"/><path d="M12 6v4"/></svg>
+      <span class="desktop" data-text="explore"></span><span class="mobile" data-text="tap"></span>
+    </button>
+    <div class="keys desktop">
+      <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><em data-text="move"></em></span>
+      <span><kbd>Shift</kbd><em data-text="run"></em></span>
+      <span><kbd>Space</kbd><em data-text="jump"></em></span>
+    </div>
+  </section>
+  <div id="times" class="glass" role="group" data-label="time">
+    <button data-time="morning" data-label="morning" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.7"/><path d="M12 1v2.6m0 16.8V23M1 12h2.6m16.8 0H23M4.2 4.2 6 6m12 12 1.8 1.8M4.2 19.8 6 18M18 6l1.8-1.8"/></svg><span data-text="morning"></span>
+    </button>
+    <button data-time="dusk" data-label="dusk" aria-pressed="true">
+      <svg viewBox="0 0 24 24"><path d="M2 17h20M5.5 20.5h13M6.6 14a5.4 5.4 0 1 1 10.8 0M12 2.3v3M3.8 6l2 2m12.4 0 2-2M1 13h2.4m17.2 0H23"/></svg><span data-text="dusk"></span>
+    </button>
+    <button data-time="night" data-label="night" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path d="M20.9 14.5A9.2 9.2 0 0 1 9.5 3.1a9.2 9.2 0 1 0 11.4 11.4Z"/><path d="M17.3 3v5.4m-2.7-2.7H20"/></svg><span data-text="night"></span>
+    </button>
+  </div>
+  <div class="aim"></div>
+  <div class="esc"><kbd>Esc</kbd><span data-text="exit"></span></div>
+  <button id="leave" class="glass circle" data-label="leave"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+  <div id="drag" data-text="drag"></div>
+  <div id="stick" class="glass" data-label="move"><i></i></div>
+  <button id="jump" class="glass circle" data-label="jump"><svg viewBox="0 0 24 24"><path d="M12 18V4m-6 6 6-6 6 6M5 21h14"/></svg></button>
+</body>
+</html>
